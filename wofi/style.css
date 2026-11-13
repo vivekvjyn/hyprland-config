@@ -1,0 +1,45 @@
+window {
+    font-family: "Adwaita Mono";
+    font-size: 14px;
+    background-color: #000000;
+    border: 1px solid #ffffff;
+}
+
+#input {
+    margin: 5px;
+    border: none;
+    background-color: #000000;
+    color: #ffffff;
+    outline: none;
+}
+
+#input:focus {
+    border: none;
+    outline: none;
+    box-shadow: none;
+}
+
+#outer-box {
+    background-color: transparent;
+    padding-bottom: 10px;
+}
+
+#scroll {
+    margin: 0px;
+    border: none;
+}
+
+#text {
+    margin: 5px;
+    padding-left: 10px;
+    color: #ffffff;
+}
+
+#entry:selected {
+    background-color: #ffffff;
+}
+
+#entry:selected #text {
+    color: #000000;
+}
+

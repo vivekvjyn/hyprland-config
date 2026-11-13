@@ -1,0 +1,21 @@
+* {
+  font-family: "Adwaita Mono";
+  font-size: 12px;
+}
+
+window#waybar {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+#battery {
+    padding: 0 10px;
+}
+
+#battery.warning {
+    color: #ff8800;
+}
+
+#battery.critical {
+    color: #ff0000;
+}
