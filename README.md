@@ -6,3 +6,5 @@ These are my hyprland setup config files
 - Topbar: `waybar`
 - Application launcher: `wofi`
 - Terminal: `kitty`
+
+> Inside `.zshrc`, change `vivek` to your username.
