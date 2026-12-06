@@ -6,7 +6,3 @@ These are my hyprland setup config files
 - Topbar: `waybar`
 - Application launcher: `wofi`
 - Terminal: `kitty`
-
-## Setup
-
-Copy the contents to `~/.config`.
