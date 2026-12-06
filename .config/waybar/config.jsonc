@@ -1,0 +1,47 @@
+{
+  "position":"top",
+  "height":30,
+  "spacing":10,
+  
+  "modules-right":[
+    "network",
+    "pulseaudio",
+    "battery"
+  ],
+
+  "modules-left": [
+    "clock"
+  ],
+  
+  "clock":{
+    "format": "\uf017 {:%H:%M  \uf073 %d-%m-%y}",
+    "tooltip-format":"{:%d %B %Y\n%A\n%H:%M}"
+  },
+  
+  "battery":{
+    "format": "{icon} {capacity}",
+    "format-charging": "\uf1e6 {capacity}",
+    "format-icons": ["\uf244", "\uf243", "\uf242", "\uf241", "\uf240"],
+    "states": {
+      "warning": 25,
+      "critical": 10
+    }
+  },
+  
+  "pulseaudio": {
+    "format": "{icon} {volume}",
+    "format-muted": "\uf026",
+    "format-icons": {
+        "default": ["\uf026", "\uf027", "\uf028"]
+    }
+  },
+
+  "network": {
+    "interface": "wlp2s0",
+    "format": "{icon} {essid}",
+    "format-disconnected": "",
+    "format-icons": ["\uf1eb"],
+    "tooltip-format": "SSID: {essid}\nIP: {ipaddr}\nSignal: {signaldBm}dBm",
+    "interval": 5
+  }
+}

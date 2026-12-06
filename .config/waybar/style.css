@@ -1,0 +1,29 @@
+* {
+  font-family: "Adwaita Mono", "Font Awesome 6 Free", "Font Awesome 6 Free Solid", "Font Awesome 7 Free", "Font Awesome 7 Free Solid";
+  font-size: 14px;
+}
+
+window#waybar {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+#battery {
+    padding: 0 10px;
+}
+
+#battery.warning {
+    color: #ff8800;
+}
+
+#battery.critical {
+    color: #ff0000;
+}
+
+#pulseaudio {
+    padding-left: 10px;
+}
+
+#clock {
+    padding-left: 10px;
+}
