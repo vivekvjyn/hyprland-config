@@ -93,7 +93,7 @@ hl.config({
         gaps_in  = 4,
         gaps_out = 8,
 
-        border_size = 1,
+        border_size = 0,
 
         -- Set to true to enable resizing windows by clicking and dragging on borders and gaps
         resize_on_border = false,
@@ -105,12 +105,12 @@ hl.config({
     },
 
     decoration = {
-        rounding       = 8,
+        rounding       = 5,
         rounding_power = 2,
 
         -- Change transparency of focused and unfocused windows
         active_opacity   = 1.0,
-        inactive_opacity = 1.0,
+        inactive_opacity = 0.9,
 
         shadow = {
             enabled      = true,

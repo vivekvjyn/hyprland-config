@@ -1,0 +1,3 @@
+set font "Adwaita Mono 10"
+set statusbar-v-padding 5
+set selection-clipboard clipboard

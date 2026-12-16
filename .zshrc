@@ -131,10 +131,11 @@ unset __conda_setup
 export CONDA_CHANGEPS1=false
 
 eval "$(starship init zsh)"
+
+# opencode
+export PATH=/home/vivek/.opencode/bin:$PATH
+
 # Added by LM Studio CLI (lms)
 export PATH="$PATH:/home/vivek/.lmstudio/bin"
 # End of LM Studio CLI section
 
-
-# opencode
-export PATH=/home/vivek/.opencode/bin:$PATH
